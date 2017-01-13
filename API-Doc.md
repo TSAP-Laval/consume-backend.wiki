@@ -102,7 +102,7 @@
 
 ```json
 {
-  "player_id": 1209319230910290
+  "player_id": 1209319230910290,
   
   "team": {
     "id": 19839,
@@ -111,7 +111,7 @@
   "season": {
     "id": 12,
     "name": "2016-2017"
-  }
+  },
   "matches": [
     {
       "match_id": 1923891283,
@@ -129,11 +129,11 @@
     {
       "match_id": 1298391829,
       "date": "2012-04-23T18:25:43.511Z",
-      "opposing": "Again Other Team"
+      "opposing": "Again Other Team",
   	  "metrics": [
         {
-  		  "id": 19283989182
-          "name": "Performance Score"
+  		  "id": 19283989182,
+          "name": "Performance Score",
           "value": 9.2,
           "deviation": 0.75
         }
@@ -169,7 +169,7 @@
 
 #### Output
 
-``` json
+```json
 {
   "match_id": 1923891283,
   "date": "2012-04-23T18:25:43.511Z",
@@ -182,10 +182,13 @@
     "id": 1892389123,
     "name": "Tigres de Montréal",
     "players": [912839128398, 89898111]
-  }
-  "player_numbers": {
-    912839128398: 22
   },
+  "players": [
+    {
+      "id": 193891283,
+      "no": 12
+    }
+  ]
   "actions": [
     {
       "id": 19832,
