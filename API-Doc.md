@@ -103,6 +103,8 @@
 ```json
 {
   "player_id": 1209319230910290,
+  "firstname": "Ken",
+  "lastname": "Bone",
   
   "team": {
     "id": 19839,
