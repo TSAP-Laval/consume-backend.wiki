@@ -158,7 +158,7 @@
 
 
 
-### `GET /api/stats/match/:match_id`
+### `GET /api/stats/match/:match_id/player/:player_id`
 
 #### Headers
 
@@ -175,22 +175,11 @@
 {
   "match_id": 1923891283,
   "date": "2012-04-23T18:25:43.511Z",
-  "home": {
+  "team": {
     "id": 192839123,
-    "name": "Other Team",
-    "players": [12938912839, 1928391823]
+    "name": "Tigres de Montreal"
   },
-  "visitor": {
-    "id": 1892389123,
-    "name": "Tigres de Montréal",
-    "players": [912839128398, 89898111]
-  },
-  "players": [
-    {
-      "id": 193891283,
-      "no": 12
-    }
-  ],
+  "opposing": "Other team name",
   "actions": [
     {
       "id": 19832,
@@ -198,10 +187,11 @@
         "nom": "tir",
         "description": "Tir au But"
       },
-      "player_id": 912839128398,
       "is_valid": true,
-      "x": 123.123123,
-      "y": 192.102930,
+      "x1": 123.123123,
+      "y1": 192.102930,
+      "x2": 123.123123,
+      "y2": 192.102930,
       "home_score": 0,
       "adv_score": 2,
       "time": "18:25.511"
